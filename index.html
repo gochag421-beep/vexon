@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="VEXON ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε. — εταιρική παρουσία">
+<title>VEXON ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.</title>
+<style>
+:root{
+  --bg:#0b1020; --card:#121a2f; --text:#eef3ff; --muted:#aeb9d2;
+  --accent:#6ee7ff; --border:rgba(255,255,255,.10);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:
+radial-gradient(circle at 15% 15%,rgba(110,231,255,.12),transparent 30%),
+radial-gradient(circle at 85% 20%,rgba(130,120,255,.12),transparent 28%),var(--bg);color:var(--text)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,92%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font-weight:800;letter-spacing:.08em}
+.nav-link{color:var(--muted)}
+.hero{min-height:72vh;display:grid;align-items:center;padding:50px 0}
+.kicker{color:var(--accent);font-size:.86rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}
+h1{font-size:clamp(2.5rem,7vw,5.2rem);line-height:.96;margin:16px 0}
+.lead{font-size:1.14rem;color:var(--muted);max-width:760px;line-height:1.7}
+.cta{display:inline-block;margin-top:24px;padding:14px 20px;border:1px solid var(--border);
+background:rgba(255,255,255,.05);border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 0 70px}
+.card{background:rgba(18,26,47,.82);border:1px solid var(--border);border-radius:20px;padding:24px}
+.card h3{margin-top:0}
+.muted{color:var(--muted);line-height:1.7}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted)}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.hero{min-height:auto;padding:70px 0}}
+</style>
+</head>
+<body>
+<div class="container">
+<nav>
+  <div class="logo">VEXON</div>
+  <a class="nav-link" href="mailto:foteinifws096@gmail.com">Επικοινωνία</a>
+</nav>
+
+<main>
+<section class="hero">
+  <div>
+    <div class="kicker">Εταιρική παρουσία</div>
+    <h1>VEXON ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.</h1>
+    <p class="lead">Σύγχρονη εταιρική παρουσία με καθαρή ψηφιακή εικόνα.</p>
+    <a class="cta" href="tel:6982202173">Καλέστε μας · 6982202173</a>
+  </div>
+</section>
+
+<section class="grid">
+  <article class="card">
+    <h3>Στοιχεία εταιρείας</h3>
+    <p class="muted">Βαλτινών 60, Αθήνα, ΤΚ 11474</p>
+  </article>
+  <article class="card">
+    <h3>Επικοινωνία</h3>
+    <p class="muted"><a href="tel:6982202173">6982202173</a><br><a href="mailto:foteinifws096@gmail.com">foteinifws096@gmail.com</a></p>
+  </article>
+  <article class="card">
+    <h3>Online παρουσία</h3>
+    <p class="muted">Η επίσημη ιστοσελίδα της εταιρείας προορίζεται να λειτουργεί στο <strong>vexon.gr</strong>.</p>
+  </article>
+</section>
+</main>
+
+<footer>
+  <div>VEXON ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.</div>
+  <div>Βαλτινών 60, Αθήνα, ΤΚ 11474 · 6982202173</div>
+</footer>
+</div>
+</body>
+</html>
